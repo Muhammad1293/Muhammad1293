@@ -1,67 +1,73 @@
-<h1 align="center">Muhammad Ramzan</h1>
-<p align="center">
-Full-Stack Developer focused on building scalable web applications with React, Next.js and Express.js.
+<div align="center">
+MUHAMMAD RAMZAN
+FULL-STACK DEVELOPER
+
+Engineering Scalable Software & Digital Solutions
+
+Building thoughtful software, solving complex problems, and turning ideas into reliable digital products.
+
+<br/>
+
+ <p align="center">
+  <a href="https://linkedin.com/in/muhammadramzan07/">
+    <img src="https://img.shields.io/badge/LINKEDIN-161B22?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:muhammadramzan1293@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-161B22?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/muhammad_ramzan1293/">
+    <img src="https://img.shields.io/badge/INSTAGRAM-161B22?style=flat-square&logo=instagram&logoColor=white" />
+  </a>
 </p>
 
----
+<br/>
 
-## About
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,php,mysql,postgres,git" />
 
-I'm a full-stack developer who enjoys building software that solves real business problems. Most of my work revolves around modern web applications, admin dashboards, financial systems, REST APIs, and database-driven platforms.
+<br/>
 
-I like writing clean, maintainable code, designing practical system architecture, and creating responsive user interfaces that are easy to use. My goal is to build applications that remain reliable as they grow.
+</div>
 
----
+<div align="center">
+WHAT I DO
+</div>
 
-## Tech Stack
+<table> <tr> <td width="33%" align="center">
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=js,react,nextjs,typescript,tailwindcss,materialui,nodejs,express,php,mysql,postgresql,git" />
-</p>
+01. APPLICATIONS
 
----
+Building modern, scalable applications with maintainable architecture and intuitive interfaces.
 
-## What I Work On
+</td> <td width="33%" align="center">
 
-- Full-stack web applications
-- Business management systems
-- Admin dashboards
-- RESTful APIs
-- Authentication and authorization
-- Database design and optimization
-- Responsive user interfaces
+02. BACKEND SYSTEMS
 
----
+Designing APIs, business logic, authentication, and efficient database structures.
 
-## Current Focus
+</td> <td width="33%" align="center">
 
-I'm currently working on production-ready applications using Next.js, React, Express.js, and PostgreSQL while continuing to improve my backend architecture, performance optimization, and software design practices.
+03. ENGINEERING
 
----
+Improving performance, system reliability, code quality, and deployment workflows.
 
-## Connect
+</td> </tr> </table>
 
-<p align="center">
-<a href="https://linkedin.com/in/muhammadramzan07/" target="_blank">
-<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-</a>
-<a href="https://www.instagram.com/muhammad_ramzan1293/" target="_blank">
-<img src="https://skillicons.dev/icons?i=instagram" height="45"/>
-</a>
-<a href="mailto:muhammadramzan1293@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
-</a>
-</p>
+<div align="center">
+CURRENTLY EXPLORING
+React Native · Mobile Application Development
 
----
+Data Engineering · Data Processing & ETL
 
-## GitHub Stats
+Software Architecture · Scalable System Design
 
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Muhammad1293&theme=tokyonight" />
-</p>
+<br/>
+GITHUB CONTRIBUTIONS
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Muhammad1293&theme=github_dark" width="100%" />
 
----
+<br/><br/>
 
-I'm always interested in collaborating on meaningful projects and connecting with other developers.
+DESIGN. DEVELOP. DEPLOY. EVOLVE.
 
+</div>
