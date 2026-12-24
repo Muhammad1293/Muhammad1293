@@ -1,5 +1,6 @@
 <div align="center">
-MUHAMMAD RAMZAN
+MUHAMMAD RAMZAN 
+ <br/>
 FULL-STACK DEVELOPER
 
 Engineering Scalable Software & Digital Solutions
@@ -21,7 +22,6 @@ Building thoughtful software, solving complex problems, and turning ideas into r
     <img src="https://img.shields.io/badge/INSTAGRAM-161B22?style=flat-square&logo=instagram&logoColor=white" />
   </a>
 </p>
-
 <br/>
 
 <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,php,mysql,postgres,git" />
